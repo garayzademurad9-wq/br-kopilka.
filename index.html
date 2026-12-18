@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BLACK RUSSIA — Калькулятор</title><link rel="stylesheet" href="css/style.css"></head>
+<body><main class="app">
+<header><div class="logo">BLACK<span>RUSSIA</span></div><div class="tag">КАЛЬКУЛЯТОР ПОКУПОК</div></header>
+<section class="hero"><p class="eyebrow">ТВОИ ФИНАНСЫ В ИГРЕ</p><h1>Контролируй<br><span>каждую покупку</span></h1><p class="muted">Рассчитывай остаток бюджета и расходы на автомобили и скины.</p></section>
+<section class="panel budget"><label for="budget">ТВОЙ ОБЩИЙ БЮДЖЕТ (₽)</label><div class="money-input"><input id="budget" type="number" min="0" placeholder="Например, 100000000"></div></section>
+<section class="stats">
+<div class="stat"><small>ОСТАЛОСЬ</small><strong id="remaining">0 ₽</strong></div>
+<div class="stat"><small>ПОТРАЧЕНО</small><strong id="spent">0 ₽</strong></div>
+<div class="stat"><small>ПРОЦЕНТ РАСХОДОВ</small><strong id="percent">0%</strong></div>
+</section>
+<section class="panel"><div class="section-title"><h2>Добавить покупку</h2><span>＋</span></div>
+<form id="purchase-form"><label for="car">НАЗВАНИЕ МАШИНЫ</label><input id="car" required placeholder="Например, BMW M5 F90">
+<label for="skin">НАЗВАНИЕ СКИНА</label><input id="skin" placeholder="Например, Red">
+<label for="price">СТОИМОСТЬ (₽)</label><input id="price" type="number" min="0" step="1" required placeholder="35000000">
+<button type="submit">＋ ДОБАВИТЬ ПОКУПКУ</button></form></section>
+<section class="panel"><div class="section-title"><h2>История покупок</h2><button class="clear" id="clear">Очистить</button></div><div id="history" class="history"><p class="empty">Покупок пока нет. Добавь первую!</p></div></section>
+<footer>Неофициальный фанатский калькулятор · BLACK RUSSIA</footer>
+</main><script src="js/app.js"></script></body></html>
